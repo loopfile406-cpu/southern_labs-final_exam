@@ -44,4 +44,19 @@ if __name__ == '__main__':
 
 
 
+
+
+student_name= input('Enter student name:')
+stduent_score =int(input('Enter score(0-100): ')
+
+while true:
+    stduent_score =int(input('Enter score(0-100): ')
+    if score > 0 and score < 0:
+        break
+
+student_records.update({'Thabo':60})
+print(student_records)
+
+
+
         
